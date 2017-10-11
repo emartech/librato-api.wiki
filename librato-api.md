@@ -23,9 +23,9 @@
 
 - Use Node.js and npm versions from `package.json`
 - `rm -rf node_modules`
-- **Remove any unnecessary files (unless already covered by `.npmignore`)**
 - `npm install`
 - `npm pack` _(creates a tarball)_
 - Unzip and check the contents of the tarball
+- **Remove tarball and any unnecessary files (unless already covered by `.npmignore`)**
 - `npm login`
 - `npm publish`
