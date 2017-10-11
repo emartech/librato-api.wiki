@@ -1,9 +1,9 @@
-# Updating the version of the package
+## Updating the version of the package
 - `npm version major` # X.x.x
 - `npm version minor` # x.X.x
 - `npm version patch` # x.x.X
 
-# Publishing
+## Publishing
 **ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
 
 - Use Node.js and npm versions from `package.json`
