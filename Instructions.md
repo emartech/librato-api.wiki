@@ -35,7 +35,7 @@
 - **Remove any unnecessary files (unless already covered by `.npmignore`)**
 - `npm install`
 
-2. _(optional)_ Check the tarball:
+2. Check the tarball:
 - `npm pack` _(creates a tarball)_
 - Check the contents of the tarball
 - **Remove the tarball**
