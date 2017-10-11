@@ -13,9 +13,11 @@
   - e.g. need to update `.node-version`, `.nvmrc`, and `.npm-version`
 
 ## Updating the version of the package
+1. Bump the version
 - `npm version major` (**1**.2.3)
 - `npm version minor` (1.**2**.3)
 - `npm version patch` (1.2.**3**)
+2. `git push`
 
 ## Testing the package without publishing
 - Use Node.js and npm versions from `package.json`
