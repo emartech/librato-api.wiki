@@ -4,7 +4,7 @@
 3. Test package without publishing
 4. Pull Request merged
 5. Update the version of the package and create a Git tag
-6. Publish
+6. Publish to npm repository
 
 ## Updating the dependencies
 - **Use Node.js and npm versions from `package.json`**
@@ -26,7 +26,7 @@
 - `npm install --save PATH_TO_TARBALL`
 - Check if install is successful 
 
-## Publishing
+## Publishing to npm repostiory
 **ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
 
 1. Prepare:
