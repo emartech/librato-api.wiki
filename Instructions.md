@@ -1,9 +1,9 @@
 ## General steps
 1. **Use Node.js and npm versions from `package.json`** 
 2. Develop
-3. Pull Request merged
-4. Update the version of the package
-5. Test before publishing
+3. Test package without publishing
+4. Pull Request merged
+5. Update the version of the package and create a Git tag
 6. Publish
 
 ## Updating the dependencies
@@ -17,7 +17,7 @@
 - `npm version minor` (1.**2**.3)
 - `npm version patch` (1.2.**3**)
 
-## Testing the package before publishing
+## Testing the package without publishing
 - Use Node.js and npm versions from `package.json`
 - `rm -rf node_modules`
 - `npm install`
