@@ -10,8 +10,8 @@
 - `rm -rf node_modules`
 - **Remove any unnecessary files (unless already covered by `.npmignore`)**
 - `npm install`
-- `npm pack` (creates a tarball)
-- Unzip and check the contents
+- `npm pack` _(creates a tarball)_
+- Unzip and check the contents of the tarball
 
 - `npm login`
 - `npm publish`
