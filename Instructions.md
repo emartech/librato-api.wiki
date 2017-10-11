@@ -1,3 +1,11 @@
+## General steps
+1. **Use Node.js and npm versions from `package.json`** 
+2. Develop
+3. Pull Request merged
+4. Update the version of the package
+5. Test before publishing
+6. Publish
+
 ## Updating the dependencies
 - **Use Node.js and npm versions from `package.json`**
 - If updating Node.js or npm, search for all occurrences of the version and update it:
