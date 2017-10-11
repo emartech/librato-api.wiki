@@ -1,7 +1,7 @@
 ## Updating the version of the package
-- `npm version major` # X.x.x
-- `npm version minor` # x.X.x
-- `npm version patch` # x.x.X
+- `npm version major` (**1**.2.3)
+- `npm version minor` (1.**2**.3)
+- `npm version patch` (1.2.**3**)
 
 ## Publishing
 **ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
