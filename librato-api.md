@@ -4,11 +4,11 @@
 - npm version patch # x.x.X
 
 # Publishing
-** ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN 
+**ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
 
 - Use Node.js and npm versions from `package.json`
 - `rm -rf node_modules`
-- ** Remove any unnecessary files (unless already covered by `.npmignore`) **
+- **Remove any unnecessary files (unless already covered by `.npmignore`)**
 - `npm install`
 - `npm pack` # creates a tarball
 - Unzip and check the contents
