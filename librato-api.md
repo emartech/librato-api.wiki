@@ -3,6 +3,15 @@
 - `npm version minor` (1.**2**.3)
 - `npm version patch` (1.2.**3**)
 
+## Testing the package before publishing
+- Use Node.js and npm versions from `package.json`
+- `rm -rf node_modules`
+- `npm install`
+- `npm pack` _(creates a tarball, e.g. `librato-api-x.x.x.tgz`)_
+
+- Go to a project where you want to install `librato-api`
+- `npm install --save PATH_TO_TARBALL`
+
 ## Publishing
 **ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
 
