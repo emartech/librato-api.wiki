@@ -21,11 +21,17 @@
 ## Publishing
 **ONLY FILES FROM `.npmignore` ARE EXCLUDED FROM THE PACKAGE WHEN PUBLISHING**
 
+1. Prepare:
 - Use Node.js and npm versions from `package.json`
 - `rm -rf node_modules`
+- **Remove any unnecessary files (unless already covered by `.npmignore`)**
 - `npm install`
+
+2. _(optional)_ Check the tarball:
 - `npm pack` _(creates a tarball)_
-- Unzip and check the contents of the tarball
-- **Remove tarball and any unnecessary files (unless already covered by `.npmignore`)**
+- Check the contents of the tarball
+- **Remove the tarball**
+
+3. Publish:
 - `npm login`
 - `npm publish`
