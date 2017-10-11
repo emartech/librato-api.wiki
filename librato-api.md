@@ -9,6 +9,7 @@
 - `npm install`
 - `npm pack` _(creates a tarball, e.g. `librato-api-x.x.x.tgz`)_
 
+
 - Go to a project where you want to install `librato-api`
 - `npm install --save PATH_TO_TARBALL`
 
@@ -21,6 +22,7 @@
 - `npm install`
 - `npm pack` _(creates a tarball)_
 - Unzip and check the contents of the tarball
+
 
 - `npm login`
 - `npm publish`
